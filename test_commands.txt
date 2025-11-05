@@ -1,0 +1,12 @@
+connect 127.0.0.1 8080
+create 1 11 HelloWorld!
+create 2 20 This is a test value
+create 3 5 Short
+read 1
+read 2
+read 3
+update 1 13 UpdatedValue!
+read 1
+delete 2
+read 2
+disconnect
